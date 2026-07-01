@@ -13,3 +13,9 @@ env/
 
 # Docker
 .dockerignore
+
+# Data and Logs
+*.log
+data/
+*.db
+*.sqlite3
